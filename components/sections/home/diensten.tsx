@@ -34,7 +34,7 @@ export const Diensten = () => {
                   jouw hond, zonder groepsuitjes, met volledige aandacht.
                 </p>
                 <div className="item_price">
-                  <span>Vanaf €12,50</span>
+                  <span>Vanaf €15,00</span>
                 </div>
                 <Link className="btn_unfill" href="/diensten">
                   <span>Bekijk prijzen</span>

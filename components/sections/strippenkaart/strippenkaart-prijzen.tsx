@@ -16,6 +16,11 @@ export const StrippenkaartPrijzen = () => {
                 Een goedkopere optie voor vaste klanten die regelmatig gebruik
                 willen maken van mijn diensten.
               </p>
+              <p className="mt-3 mb-0">
+                Strippenkaarten gelden doordeweeks. In het weekend geldt een
+                toeslag per strip: €3,00 voor uitlaten en €5,00 voor dagopvang
+                of logeren.
+              </p>
             </div>
           </div>
         </div>
@@ -35,8 +40,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">10x Uitlaten</div>
                     <div className="item_price">
-                      <del className="discount">€125,00</del>
-                      <span>€118,00</span>
+                      <del className="discount">€150,00</del>
+                      <span>€142,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -56,8 +61,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">15x Uitlaten</div>
                     <div className="item_price">
-                      <del className="discount">€187,50</del>
-                      <span>€170,00</span>
+                      <del className="discount">€225,00</del>
+                      <span>€205,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -77,8 +82,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">20x Uitlaten</div>
                     <div className="item_price">
-                      <del className="discount">€250,00</del>
-                      <span>€215,00</span>
+                      <del className="discount">€300,00</del>
+                      <span>€260,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -105,8 +110,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">10x Uitlaten</div>
                     <div className="item_price">
-                      <del className="discount">€175,00</del>
-                      <span>€165,00</span>
+                      <del className="discount">€220,00</del>
+                      <span>€209,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -126,8 +131,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">15x Uitlaten</div>
                     <div className="item_price">
-                      <del className="discount">€262,50</del>
-                      <span>€240,00</span>
+                      <del className="discount">€330,00</del>
+                      <span>€300,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -147,8 +152,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">20x Uitlaten</div>
                     <div className="item_price">
-                      <del className="discount">€350,00</del>
-                      <span>€305,00</span>
+                      <del className="discount">€440,00</del>
+                      <span>€380,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -245,8 +250,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">5x Logeren</div>
                     <div className="item_price">
-                      <del className="discount">€135,00</del>
-                      <span>€128,00</span>
+                      <del className="discount">€150,00</del>
+                      <span>€142,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -266,8 +271,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">10x Logeren</div>
                     <div className="item_price">
-                      <del className="discount">€270,00</del>
-                      <span>€245,00</span>
+                      <del className="discount">€300,00</del>
+                      <span>€272,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
@@ -287,8 +292,8 @@ export const StrippenkaartPrijzen = () => {
                   <div className="d-flex justify-content-between align-items-center">
                     <div className="service_time">15x Logeren</div>
                     <div className="item_price">
-                      <del className="discount">€405,00</del>
-                      <span>€350,00</span>
+                      <del className="discount">€450,00</del>
+                      <span>€390,00</span>
                     </div>
                   </div>
                   <h3 className="item_title mb-0">
